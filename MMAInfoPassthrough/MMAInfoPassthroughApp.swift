@@ -11,7 +11,7 @@ import SwiftUI
 struct MMAInfoPassthroughApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            FighterStreamView()
         }
     }
 }
